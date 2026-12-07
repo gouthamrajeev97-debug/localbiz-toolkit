@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple content planning demo for independent businesses.">
+  <title>LocalBiz Toolkit — Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LocalBiz Toolkit home">localbiz<span>.</span></a>
+    <span class="tag">EARLY DEMO · OPEN SOURCE</span>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">A LITTLE MORE CLARITY FOR SMALL BUSINESS</p>
+      <h1>Make your next<br><em>good post</em> happen.</h1>
+      <p class="lede">A lightweight workspace to plan content, shape captions and keep your marketing moving — without an agency-sized budget.</p>
+    </section>
+
+    <section class="grid">
+      <article class="panel composer">
+        <div class="panel-head">
+          <div><p class="eyebrow">01 / CAPTION WORKSPACE</p><h2>Shape a post</h2></div>
+          <span class="dot"></span>
+        </div>
+        <label for="business">Business type</label>
+        <select id="business">
+          <option>Restaurant or café</option>
+          <option>Barber or salon</option>
+          <option>Independent shop</option>
+          <option>Freelancer or creator</option>
+        </select>
+        <label for="topic">What are you promoting?</label>
+        <input id="topic" type="text" placeholder="e.g. Friday lunch special">
+        <label for="tone">Tone</label>
+        <select id="tone">
+          <option>Friendly and welcoming</option>
+          <option>Bold and playful</option>
+          <option>Premium and minimal</option>
+        </select>
+        <button id="generate">Create a caption draft</button>
+        <div class="result" aria-live="polite">
+          <p class="eyebrow">YOUR DRAFT</p>
+          <p id="caption">Your caption will appear here. Add a topic above to get started.</p>
+          <button class="secondary" id="copy">Copy caption</button>
+          <span id="status" role="status"></span>
+        </div>
+      </article>
+
+      <article class="panel planner">
+        <div class="panel-head">
+          <div><p class="eyebrow">02 / WEEKLY PLANNER</p><h2>Keep it moving</h2></div>
+          <span class="count">3 prompts</span>
+        </div>
+        <div class="day"><span>MON</span><div><b>Behind the scenes</b><small>Show the people or process behind the business.</small></div></div>
+        <div class="day"><span>WED</span><div><b>Helpful or useful tip</b><small>Answer one question customers often ask.</small></div></div>
+        <div class="day"><span>FRI</span><div><b>Product or service spotlight</b><small>Feature one thing you want more people to discover.</small></div></div>
+        <p class="note">Starter prompts — adapt the days and ideas to your own audience.</p>
+      </article>
+
+      <article class="panel checklist">
+        <div class="panel-head">
+          <div><p class="eyebrow">03 / QUICK CHECKLIST</p><h2>Before you post</h2></div>
+          <span class="count" id="progress">0 / 4</span>
+        </div>
+        <label class="check"><input type="checkbox"> Is the message clear?</label>
+        <label class="check"><input type="checkbox"> Does the image or video look good on mobile?</label>
+        <label class="check"><input type="checkbox"> Have you included a useful call to action?</label>
+        <label class="check"><input type="checkbox"> Have you checked spelling and business details?</label>
+      </article>
+    </section>
+
+    <footer>
+      <span>LOCALBIZ TOOLKIT · PROTOTYPE 0.1</span>
+      <span>Built to make useful marketing tools more accessible.</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
